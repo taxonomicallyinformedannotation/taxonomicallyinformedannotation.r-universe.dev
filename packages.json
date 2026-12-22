@@ -2,6 +2,7 @@
     {
         "package": "mztabm",
         "url": "https://github.com/zamboni-lab/mztab-m-rs",
+        "branch": "main",
         "subdir": "bindings/r"
     },
     {
