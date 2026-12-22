@@ -1,5 +1,10 @@
 [
     {
+        "package": "mztabm",
+        "url": "https://github.com/zamboni-lab/mztab-m-rs",
+        "subdir": "bindings/r"
+    },
+    {
         "package": "tima",
         "maintainer": "Adriano Rutz <adafede@gmail.com>",
         "url": "https://github.com/taxonomicallyinformedannotation/tima"
